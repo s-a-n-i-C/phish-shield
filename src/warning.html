@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Possible phishing site</title>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #6b1212; color: #fff; font: 17px/1.5 system-ui, sans-serif; }
+    main { max-width: 560px; padding: 32px; }
+    h1 { font-size: 30px; line-height: 1.2; margin: 0 0 16px; }
+    #host { font-weight: 700; overflow-wrap: anywhere; }
+    button { font: inherit; padding: 10px 18px; border-radius: 8px; border: 1px solid #fff; background: transparent; color: #fff; cursor: pointer; }
+    #back { background: #fff; color: #6b1212; font-weight: 600; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>This may be a phishing site</h1>
+    <p>Phish Shield stopped <span id="host"></span> from opening. Don't enter passwords or card details there.</p>
+    <ul id="reasons"></ul>
+    <div class="actions">
+      <button id="back">Leave this site</button>
+      <button id="once">Open it this time</button>
+      <button id="always">This site is safe</button>
+    </div>
+  </main>
+  <script type="module" src="warning.js"></script>
+</body>
+</html>
