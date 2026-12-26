@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Phish Shield",
+  "version": "0.1.0",
+  "description": "Warns you about lookalike and known phishing sites before you type a password. Checks run on your device.",
+  "minimum_chrome_version": "111",
+  "permissions": ["storage", "alarms", "activeTab"],
+  "host_permissions": ["https://raw.githubusercontent.com/openphish/public_feed/*"],
+  "background": { "service_worker": "src/background.js", "type": "module" },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["src/content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": { "default_popup": "src/popup.html", "default_title": "Phish Shield" }
+}

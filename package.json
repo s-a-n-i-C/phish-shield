@@ -1,0 +1,10 @@
+{
+  "name": "phish-shield",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser extension that warns about phishing sites before you type a password",
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" }
+}
